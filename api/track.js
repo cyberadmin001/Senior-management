@@ -19,6 +19,6 @@ export default async function handler(req, res) {
   console.log(`Tracking click: RID=${rid}, IP=${userIp}, User-Agent=${userAgent}, Referer=${referer}, Timestamp=${timestamp}`);
 
   // 7. Redirect the user to the form (after tracking)
-  res.redirect(302, "https://forms.office.com/r/zXyWWXf4Y3");
+  res.redirect(302, "https://forms.office.com/r/zXyWWXf4Y3?origin=lprLink");
   // The status 302 indicates a temporary redirect (can also use 301 for permanent)
 }
